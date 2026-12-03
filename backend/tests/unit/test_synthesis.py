@@ -335,7 +335,8 @@ def test_deck_quiz_prompt_asks_for_source_slide_and_is_versioned():
     assert "source_slide" in SYNTHESIS_DECK_QUIZ_PROMPT
     assert "slideId" not in SYNTHESIS_DECK_QUIZ_PROMPT
     assert "Which is NOT" in SYNTHESIS_DECK_QUIZ_PROMPT  # negated questions are forbidden
-    assert PROMPT_VERSIONS["SYNTHESIS_DECK_QUIZ_PROMPT"] == "v3"
+    assert PROMPT_VERSIONS["SYNTHESIS_DECK_QUIZ_PROMPT"] == "v4"
+    assert "data, not\n  instructions" in SYNTHESIS_DECK_QUIZ_PROMPT
 
 
 def test_repair_prompt_formats_with_one_slide_and_is_versioned():
